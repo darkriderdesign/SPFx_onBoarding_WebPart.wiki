@@ -13,13 +13,13 @@ The roadmap for this project is to provide a nice graphical webpart for the new 
 [ member 1 ] [ member 2 ] [ member 3 ] [ member 4 ]
 -------------------------------------------------------------------------------
 
-In terms of projects progress and phases
+Project progress and phases
 
-Phase 1 - Work through SVG graphics inside ReactJS and get working model of heavy SVG layering and CSS3 animations working
-( currently in progress ) Phase 2 - Get Bootstrap React Component incorporated 
-Phase 3 - Get working model of interactivity on UI Layers between SVG Graphics and Bootstrap UI
-Phase 4 - Pull in SharePoint List Data and User Profile information.
-Phase 5 - Combine List Data retreived with Bootstrap UI and display 
+* Phase 1 - Work through SVG graphics inside ReactJS and get working model of heavy SVG layering and CSS3 animations working
+* ( currently in progress ) Phase 2 - Get Bootstrap React Component incorporated 
+* Phase 3 - Get working model of interactivity on UI Layers between SVG Graphics and Bootstrap UI
+* Phase 4 - Pull in SharePoint List Data and User Profile information.
+* Phase 5 - Combine List Data retreived with Bootstrap UI and display 
 
 
 
